@@ -1,0 +1,11 @@
+{
+  "key.villagerhudplus.cycle_mode": "Cycle HUD Mode",
+  "key.villagerhudplus.pin_villager": "Pin / Unpin Villager Card",
+  "key.villagerhudplus.open_config": "Open Villager HUD Plus Config",
+  "key.villagerhudplus.quick_cycle": "Quick Cycle Trade (In Screen)",
+  "screen.villagerhudplus.config": "Villager HUD Plus Settings",
+  "button.villagerhudplus.cycle": "Cycle",
+  "button.villagerhudplus.autoroll": "Auto-Roll",
+  "button.villagerhudplus.autoroll_stop": "Stop Roll",
+  "button.villagerhudplus.buy_all": "xMax"
+}

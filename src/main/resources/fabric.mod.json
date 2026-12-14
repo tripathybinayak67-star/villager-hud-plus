@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "villagerhudplus",
+  "version": "${version}",
+  "name": "Villager HUD Plus",
+  "description": "In-world locked and unlocked villager trade HUD, one-click trade cycling, enchantment sniper, deal grading, and 20+ trading hall utilities.",
+  "authors": [
+    "Villager HUD Plus Contributors"
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/mod/villager-hud-plus",
+    "sources": "https://github.com/villager-hud-plus/villager-hud-plus"
+  },
+  "license": "MIT",
+  "icon": "assets/villagerhudplus/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.villagerhudplus.VillagerHudPlus"
+    ],
+    "client": [
+      "dev.villagerhudplus.client.VillagerHudPlusClient"
+    ]
+  },
+  "mixins": [
+    "villagerhudplus.mixins.json",
+    {
+      "config": "villagerhudplus.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=26.1 <=26.4.99",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

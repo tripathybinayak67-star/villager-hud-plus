@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "dev.villagerhudplus.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "AbstractVillagerAccessor",
+    "MerchantMenuAccessor",
+    "VillagerAccessor",
+    "ZombieVillagerAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
